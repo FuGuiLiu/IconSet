@@ -21,3 +21,12 @@
   - `OKX.svg`：`7066e45015548ad688d4293988154634fd2d1f11730e4211bb7922ba1b2976ff`
 
 仅用于个人配置、学习参考，不用于商业或牟利；各品牌商标与图形权利归其权利人所有。
+
+## USCrypto.png / USCrypto.svg
+
+- 用途：欧美交易所（Coinbase / Kraken）策略组图标（Mihomo、Surge）。
+- 来源：原创蓝色交易所矢量徽章，超采样渲染为 `144x144` RGBA PNG。
+- 归档日期：2026-12-11。
+- SHA-256：
+  - `USCrypto.png`：`3b3ec90797101faa07fadbe1b82e407903b3a6b0b22aebd8ed096bffcb9ce9b4`
+  - `USCrypto.svg`：`f500bff90403332201456408015b0e4113a8af96657e8501f96dd55a164489a1`

@@ -27,3 +27,21 @@
   - `Wallet.svg`：`3c358f7407d416b8b8e93faaac2220af0f1fd1ed3fddc8c4473acc61786a9009`
 
 仅用于个人配置、学习参考，不用于商业或牟利。
+
+## EUFinance.png / EUFinance.svg
+
+- 用途：欧区金融（N26 / Amex DE / MyFin / Neverless）策略组图标（Mihomo、Surge）。
+- 来源：原创欧盟蓝金配色欧元矢量徽章，超采样渲染为 `144x144` RGBA PNG。
+- 归档日期：2026-12-11。
+- SHA-256：
+  - `EUFinance.png`：`975593a699b13063789edd6a1a9414c4bf7a14470d601d7c70ede6fa1d8c5307`
+  - `EUFinance.svg`：`ea1a4f2377df5b5cf756e98429c5917deff9e557bfda8a587dee512916e893d7`
+
+## RegionalWallet.png / RegionalWallet.svg
+
+- 用途：区域钱包（Touch 'n Go eWallet / GoPay / Chipper Cash / Paga）策略组图标（Mihomo、Surge）。
+- 来源：原创暖橙全球钱包矢量徽章，超采样渲染为 `144x144` RGBA PNG。
+- 归档日期：2026-12-11。
+- SHA-256：
+  - `RegionalWallet.png`：`07f636c81ec9b3d8ac0830024a62c8ea15cd586a4668017b53dae7f8d6ec2f3a`
+  - `RegionalWallet.svg`：`6a5cfdeb28352dd081dc20f36b0c7ea012643b48dcd425737588fcba7929cd7c`
